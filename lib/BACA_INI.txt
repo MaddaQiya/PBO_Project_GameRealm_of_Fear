@@ -1,0 +1,11 @@
+Letakkan file SQLite JDBC driver di folder ini:
+
+Download dari:
+  https://github.com/xerial/sqlite-jdbc/releases/latest
+
+Cari file bernama: sqlite-jdbc-x.x.x.jar
+Letakkan di folder lib/ ini.
+
+Di NetBeans:
+  Klik kanan Project → Properties → Libraries → Add JAR/Folder
+  Pilih file sqlite-jdbc-x.x.x.jar dari folder lib/ ini.
